@@ -11,28 +11,28 @@
   "schema": "mathesis.paper-targets.v1",
   "targets": {
     "proposition": {
-      "kind": "open-question",
+      "kind": "written-result",
       "reading": {
         "en": {
-          "statement": "At α = 1, consider Borel probability measures μ on ℝ supported on [0,∞) with raw moments m₁ = 1, m₂ = 5/3, m₃ = 3 and m₄ = 17/3. Prove that the mean efficiency E[(1 + X)⁻¹] is at most 11/18, with equality for the uniform law on {0,1,2}; prove that no feasible law is supported almost everywhere on two real points; and prove that after dropping the fourth-moment constraint the first three moments admit a law with mean efficiency 37/60, strictly larger than every four-moment feasible value.",
-          "title": "Farih's fourth-moment question at an exact instance",
-          "value": "This instance shows that a fourth-moment constraint can strictly lower the attainable mean efficiency and that two-point extremizers do not persist in general."
+          "statement": "At $\\alpha=1$, consider Borel probability laws on $\\mathbb R$ concentrated on $[0,\\infty)$ with raw moments $m_1=1$, $m_2=\\frac{5}{3}$, $m_3=3$, and $m_4=\\frac{17}{3}$. Prove that every such law has mean efficiency $\\mathbb E[(1+X)^{-1}]\\le\\frac{11}{18}$ and that the uniform law on $\\{0,1,2\\}$ satisfies all four moment constraints and attains this bound. Prove that no feasible law is concentrated on two real points. After dropping the fourth-moment constraint, show that the law assigning masses $\\frac{10}{27},\\frac{16}{27},\\frac{1}{27}$ to $0,\\frac{3}{2},3$, respectively, satisfies the first three moment constraints and has mean efficiency $\\frac{37}{60}$, strictly greater than the mean efficiency of every law satisfying all four constraints.",
+          "title": "An exact fourth-moment bound for mean efficiency",
+          "value": "At an intermediate third raw moment, the fourth-moment constraint gives an attained upper bound below a value attainable with only three moments and excludes every two-point law."
         },
         "zh": {
-          "statement": "在 α = 1 时，考虑 ℝ 上支撑于 [0,∞) 的 Borel 概率测度 μ，其原始矩满足 m₁ = 1、m₂ = 5/3、m₃ = 3、m₄ = 17/3。证明平均效率 E[(1 + X)⁻¹] 不超过 11/18，且 {0,1,2} 上的均匀分布达到等号；证明不存在几乎处处支撑在两个实数点上的可行测度；并证明去掉四阶矩约束后，前三阶矩存在一个平均效率为 37/60 的可行测度，严格大于所有四阶矩可行值。",
-          "title": "Farih 的精确实例四阶矩平均效率问题",
-          "value": "这个实例表明，四阶矩约束可以严格降低可达到的平均效率，而两点极值分布一般不会保持。"
+          "statement": "在 $\\alpha=1$ 时，考虑集中于 $[0,\\infty)$ 的 $\\mathbb R$ 上的 Borel 概率分布，其原始矩为 $m_1=1$、$m_2=\\frac{5}{3}$、$m_3=3$、$m_4=\\frac{17}{3}$。证明任一此类分布的平均效率满足 $\\mathbb E[(1+X)^{-1}]\\le\\frac{11}{18}$，且 $\\{0,1,2\\}$ 上的均匀分布满足全部四个矩约束并达到该上界。证明不存在集中在两个实数点上的可行分布。去掉四阶矩约束后，证明在 $0,\\frac{3}{2},3$ 三点分别赋予概率 $\\frac{10}{27},\\frac{16}{27},\\frac{1}{27}$ 的分布满足前三个矩约束，其平均效率为 $\\frac{37}{60}$，严格大于满足全部四个矩约束的任一分布的平均效率。",
+          "title": "平均效率的四阶矩精确上界",
+          "value": "在一个中间第三原始矩值处，第四矩约束给出了可达上界，该上界低于仅约束前三个矩时的一个可达值，并排除了所有两点分布。"
         }
       },
       "source": {
         "authors": [
-          "Badr Farih"
+          "Trureturing"
         ],
-        "locator": "arXiv:2609.15443v3, §10.6, printed p. 31.",
+        "locator": "The Trureturing problem dossier, lines 22 through 36, links the exact-event preregistration in project issue 34960 and records the selected moments and conclusions. The fixed Lean result theorem, lines 235 through 245, proves this instance.",
         "path": "README.md",
-        "prior_credit": "Badr Farih posed the fourth-moment and continued-two-point questions in §10.6. TrureTuring later settled the registered exact instance at α = 1 in D5.S3.Analytic.Stieltjes.FarihFourthMoment.result at fixed commit 1161e97e2525bf5f234321685d4420c8c52f30a4.",
-        "revision": "1f8a4d46cc7b608cab2699fb1eb3eb0d879378af",
-        "sha256": "f898e9a47f7c2fc0f546b17588d45edcce4c639244b75623e60bfc868c9e3ef0"
+        "prior_credit": "Badr Farih posed the general fourth-moment and two-point questions in Section Ten, subsection Six, printed page thirty-two. Trureturing registered the project event, selected the moment vector and proved the exact instance in Lean.",
+        "revision": "597a91be581c9ca757711f3e5af9cc65aac92078",
+        "sha256": "d61f7ff5d87d7f68d13f15afcf553675512ce15041119cf8d5bead1c4427d813"
       },
       "state": "preparing",
       "target_digest": "ca75b82fa6af44fee3e89f7eb9ddcf83f656c0a1d837ddd8405aadfd285212f5"
